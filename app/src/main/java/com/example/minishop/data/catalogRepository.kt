@@ -17,4 +17,12 @@ class CatalogRepository {
     suspend fun getProductById(id: Int): Product {
         return api.getProductById(id)
     }
+
+    suspend fun getCategories(): List<String> {
+        return api.getCategoryList()
+    }
+
+    suspend fun getProductsByCategory(category: String): List<Product> {
+        return api.getProductsByCategory(category).products
+    }
 }

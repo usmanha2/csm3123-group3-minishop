@@ -2,4 +2,39 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand & Light Theme Palette -->
+    <color name="brand_primary">#FF1D4ED8</color>
+    <color name="brand_on_primary">#FFFFFFFF</color>
+    <color name="brand_primary_container">#FFDBEAFE</color>
+    <color name="brand_on_primary_container">#FF1E3A8A</color>
+
+    <color name="brand_secondary">#FF0F766E</color>
+    <color name="brand_on_secondary">#FFFFFFFF</color>
+    <color name="brand_secondary_container">#FFCCFBF1</color>
+    <color name="brand_on_secondary_container">#FF134E4A</color>
+
+    <color name="surface_background">#FFF8FAFC</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="surface_variant">#FFF1F5F9</color>
+    <color name="on_surface_primary">#FF0F172A</color>
+    <color name="on_surface_secondary">#FF64748B</color>
+    <color name="outline_subtle">#FFE2E8F0</color>
+
+    <color name="error_red">#FFDC2626</color>
+    <color name="on_error">#FFFFFFFF</color>
+
+    <!-- Dark Theme Palette -->
+    <color name="brand_primary_dark">#FF93C5FD</color>
+    <color name="brand_on_primary_dark">#FF1E3A8A</color>
+    <color name="brand_primary_container_dark">#FF1E40AF</color>
+    <color name="brand_on_primary_container_dark">#FFDBEAFE</color>
+
+    <color name="surface_background_dark">#FF0F172A</color>
+    <color name="surface_card_dark">#FF1E293B</color>
+    <color name="surface_variant_dark">#FF334155</color>
+    <color name="on_surface_primary_dark">#FFF8FAFC</color>
+    <color name="on_surface_secondary_dark">#FF94A3B8</color>
+    <color name="outline_subtle_dark">#FF334155</color>
+    <color name="error_red_dark">#FFF87171</color>
 </resources>

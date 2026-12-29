@@ -24,4 +24,10 @@ interface DummyJsonApi {
 
     @GET("products/search")
     suspend fun searchProducts(@Query("q") query: String): ProductListResponse
+
+    @GET("products/category-list")
+    suspend fun getCategoryList(): List<String>
+
+    @GET("products/category/{category}")
+    suspend fun getProductsByCategory(@Path("category") category: String): ProductListResponse
 }

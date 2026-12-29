@@ -1,3 +1,54 @@
 <resources>
-    <string name="app_name">MiniShop</string>
+    <string name="app_name">Mini Shop</string>
+
+    <!-- Currency prefix matching DummyJSON catalog prices -->
+    <string name="currency_symbol">$</string>
+
+    <!-- Catalog & Product Detail -->
+    <string name="search_products_hint">Search products…</string>
+    <string name="category_all">All</string>
+    <string name="catalog_empty_results">No products found.</string>
+    <string name="product_detail_title">Product Details</string>
+    <string name="product_detail_description_label">Description</string>
+    <string name="product_add_to_cart">Add to Cart</string>
+    <string name="product_quick_add">Add</string>
+    <string name="cart_added_feedback">Added %1$s to cart</string>
+    <string name="cart_action_view_cart">View Cart</string>
+
+    <!-- Cart Screen -->
+    <string name="cart_title">My Cart</string>
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_empty_subtitle">Add products from the catalog and they will appear here.</string>
+    <string name="cart_browse_products">Browse Products</string>
+
+    <!-- Cart Item -->
+    <string name="cart_item_remove">Remove</string>
+    <string name="cart_item_unit_price">%1$s%2$.2f each</string>
+    <string name="cart_price_format">%1$s%2$.2f</string>
+
+    <!-- Order Summary -->
+    <string name="order_summary_title">Order Summary</string>
+    <string name="order_summary_total_items">Total Items</string>
+    <string name="order_summary_subtotal">Subtotal</string>
+    <string name="order_summary_grand_total">Grand Total</string>
+    <string name="order_summary_checkout">Checkout</string>
+    <string name="cart_item_count_single">1 item</string>
+    <string name="cart_items_count">%1$d items</string>
+
+    <!-- Dialogs & Feedback -->
+    <string name="cart_checkout_dialog_title">Confirm Checkout</string>
+    <string name="cart_checkout_dialog_message">You are about to place an order for %1$s with a total of %2$s.</string>
+    <string name="cart_checkout_confirm">Place Order</string>
+    <string name="cart_checkout_cancel">Cancel</string>
+    <string name="cart_order_placed">Order placed successfully!</string>
+    <string name="cart_item_removed">Removed %1$s</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_open_cart">Open shopping cart</string>
+    <string name="cd_product_thumbnail">Product image</string>
+    <string name="cd_decrease_quantity">Decrease quantity</string>
+    <string name="cd_increase_quantity">Increase quantity</string>
+    <string name="cd_remove_item">Remove item from cart</string>
+    <string name="cd_empty_cart">Empty shopping cart</string>
 </resources>
