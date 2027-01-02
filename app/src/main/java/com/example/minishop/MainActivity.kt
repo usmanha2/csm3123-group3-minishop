@@ -22,6 +22,7 @@ import com.example.minishop.catalog.CatalogViewModel
 import com.example.minishop.catalog.ProductAdapter
 import com.example.minishop.data.CartRepositoryImpl
 import com.example.minishop.data.local.ShopDatabase
+import com.example.minishop.ui.about.AboutActivity
 import com.example.minishop.ui.cart.CartActivity
 import com.example.minishop.ui.detail.ProductDetailActivity
 import com.google.android.material.appbar.MaterialToolbar
@@ -50,6 +51,7 @@ class MainActivity : AppCompatActivity() {
 
         val mainRoot = findViewById<View>(R.id.mainRoot)
         val toolbarCatalog = findViewById<MaterialToolbar>(R.id.toolbarCatalog)
+        val btnAboutContainer = findViewById<View>(R.id.btnAboutContainer)
         val btnCartContainer = findViewById<View>(R.id.btnCartContainer)
         val tvCartBadge = findViewById<TextView>(R.id.tvCartBadge)
         val etSearch = findViewById<TextInputEditText>(R.id.etSearch)
@@ -77,6 +79,10 @@ class MainActivity : AppCompatActivity() {
                 rvInitialBottom + systemBars.bottom
             )
             insets
+        }
+
+        btnAboutContainer.setOnClickListener {
+            startActivity(AboutActivity.newIntent(this))
         }
 
         btnCartContainer.setOnClickListener {

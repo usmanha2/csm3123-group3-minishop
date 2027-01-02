@@ -46,9 +46,25 @@
     <!-- Content Descriptions -->
     <string name="cd_navigate_back">Navigate back</string>
     <string name="cd_open_cart">Open shopping cart</string>
+    <string name="cd_open_about">About and data sources</string>
     <string name="cd_product_thumbnail">Product image</string>
     <string name="cd_decrease_quantity">Decrease quantity</string>
     <string name="cd_increase_quantity">Increase quantity</string>
     <string name="cd_remove_item">Remove item from cart</string>
     <string name="cd_empty_cart">Empty shopping cart</string>
+
+    <!-- About / Data Sources Screen -->
+    <string name="about_title">About &amp; Data Sources</string>
+    <string name="about_app_subtitle">CSM3123 — Group 3 • Version 1.0</string>
+    <string name="about_app_description">Mini Shop is a native Android shopping app featuring a live product catalog, category browsing, keyword search, product details, and a persistent shopping cart stored locally with Room (SQLite).</string>
+    <string name="about_data_source_heading">API Data Source</string>
+    <string name="about_api_provider_name">DummyJSON API</string>
+    <string name="about_api_provider_desc">Product catalog, categories, search results, descriptions, pricing, and product thumbnails are provided by DummyJSON (free public REST API, no API key required).</string>
+    <string name="about_api_url">https://dummyjson.com/docs</string>
+    <string name="about_open_api_docs">Visit DummyJSON Docs</string>
+    <string name="about_storage_heading">Local Storage &amp; Libraries</string>
+    <string name="about_storage_desc">• Cart persistence: AndroidX Room (SQLite)\n• Networking: Retrofit &amp; Gson\n• Image loading: Coil\n• UI: Material Components 3 (XML Views)</string>
+    <string name="about_team_heading">Developed By</string>
+    <string name="about_team_members">CSM3123 Group 3\n• Usman — API, Retrofit &amp; Product Catalog\n• Zikry — Room Database &amp; Cart Persistence\n• Wafi — Cart UI, Order Summary &amp; App Polish</string>
+    <string name="about_no_browser_error">No browser app found to open link.</string>
 </resources>
